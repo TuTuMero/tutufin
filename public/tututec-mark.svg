@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="TuTu Tec">
+  <title>TuTu Tec</title>
+  <defs>
+    <linearGradient id="tt-mark-grad" x1="0" y1="100" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#tt-mark-grad)" transform="translate(0,0)">
+    <polygon points="18.4,9.5 55.8,9.5 49.5,18.6 25.4,18.6 17.5,28.3 43.5,28.3 36.8,37.9 0,37.9"/>
+    <polygon points="28.1,37.9 36.8,37.9 36.8,73.2 44.7,79.8 53.2,90.6 28.1,69.5"/>
+    <polygon points="64.9,9.5 99.5,9.5 93.3,18.6 71.9,18.6 53.2,45.5 53.2,90.6 44.7,83.5 44.7,37.9"/>
+    <polygon points="67.8,28.3 90.9,28.3 84.5,37.9 70.8,37.9 70.8,69.5 62,76.2 62,37.9"/>
+  </g>
+</svg>

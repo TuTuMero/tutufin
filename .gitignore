@@ -1,0 +1,21 @@
+# Dependencias y compilación
+node_modules/
+dist/
+
+# Conexión a la base de datos (nunca se sube; usa .env.example como plantilla)
+.env
+.env.*
+!.env.example
+
+# Script de Gmail generado: lleva la URL y la clave de TU proyecto (se crea con `npm run correos`)
+correos/TuTuFinCorreos.gs
+
+# Personal / local
+respaldo/
+CLAUDE.md
+.claude/
+
+# Sistema
+*.log
+.DS_Store
+Thumbs.db
